@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enquiry - Taetso Tech Solutions</title>
+</head>
+<script src="css/js/images/script.js"></script>
+
+<body>
+
+    <header>
+        <h1>Taetso Tech Solutions</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="enquiry.html">Enquiry</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Make an Enquiry</h2>
+
+        <p>
+            Please complete the form below if you would like more information
+            about our IT support and computer services.
+        </p>
+
+        <form>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"><br><br>
+
+            <label for="service">Service Required:</label><br>
+            <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option value="computer-repair">Computer and Laptop Repairs</option>
+                <option value="software">Software Installation</option>
+                <option value="virus-removal">Virus and Malware Removal</option>
+                <option value="upgrades">Computer Upgrades</option>
+                <option value="backup">Data Backup</option>
+                <option value="wifi">Network and Wi-Fi Setup</option>
+            </select><br><br>
+
+            <label for="message">Your Enquiry:</label><br>
+            <textarea id="message" name="message" rows="6" cols="40"></textarea><br><br>
+
+            <button type="submit">Submit Enquiry</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taetso Tech Solutions. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
